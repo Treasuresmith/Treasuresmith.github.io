@@ -1,0 +1,7 @@
+# Keep resumes, saved postings and results private
+*.pdf
+*.docx
+*.txt
+!requirements.txt
+job_matches.*
+__pycache__/
